@@ -1,0 +1,47 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and credentials
+.streamlit/secrets.toml
+.env
+
+# Large datasets and archives
+*.zip
+*.parquet
+
+# Large text model - hosted separately
+models/text/model.safetensors
+
+# Old unused transformer directory
+/trnsformer/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Backup files containing old credentials
+app_backup.py
+
+# Extra audio model files not used by app.py
+/audio_emotion.h5
+/label_encoder.pkl
+
+# Notebooks and development scripts
+*.ipynb
+/check_labels.py
+/check_models.py
+/check_text_config.py
+/inspect_audio.py
+/test_text_model.py
+
+# Project presentation and exported HTML
+/*.pptx
+/*.html
+
+# Dataset files
+*.parquet
+*.zip

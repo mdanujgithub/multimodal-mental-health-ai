@@ -1,0 +1,15 @@
+{
+    "sample_rate": 22050,
+    "n_mfcc": 40,
+    "max_len": 130,
+    "emotion_classes": [
+        "angry",
+        "calm",
+        "disgust",
+        "fearful",
+        "happy",
+        "neutral",
+        "sad",
+        "surprised"
+    ]
+}
